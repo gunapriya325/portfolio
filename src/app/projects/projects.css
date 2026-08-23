@@ -93,6 +93,10 @@
   background: linear-gradient(135deg, #17144c, #0b1021 55%, #163c45);
 }
 
+.attendance-theme {
+  background: linear-gradient(135deg, #063f45, #0b1021 55%, #35154b);
+}
+
 .project-image::before {
   content: '';
   position: absolute;

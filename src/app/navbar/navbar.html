@@ -1,5 +1,5 @@
 <nav class="navbar">
-  <a routerLink="/home" class="logo">Port<span>folio</span></a>
+  <a href="#home" class="logo" (click)="scrollToSection('home')"> Port<span>folio</span> </a>
 
   <input type="checkbox" id="menu-toggle" class="menu-toggle" />
 
@@ -10,12 +10,34 @@
   </label>
 
   <ul class="nav-links">
-    <li><a routerLink="/home" style="--i: 1">Home</a></li>
-    <li><a routerLink="/about" style="--i: 2">About</a></li>
-    <li><a routerLink="/skill" style="--i: 3">Skills</a></li>
-    <li><a routerLink="/projects" style="--i: 4">Projects</a></li>
-    <li><a routerLink="/experience" style="--i: 5">Experience</a></li>
-    <li><a routerLink="/certificates" style="--i: 6">Certificates</a></li>
-    <li><a routerLink="/contact" style="--i: 6">Contact</a></li>
+    <li>
+      <a href="#home" style="--i: 1" (click)="scrollToSection('home')"> Home </a>
+    </li>
+
+    <li>
+      <a href="#about" style="--i: 2" (click)="scrollToSection('about')"> About </a>
+    </li>
+
+    <li>
+      <a href="#skill" style="--i: 3" (click)="scrollToSection('skill')"> Skills </a>
+    </li>
+
+    <li>
+      <a href="#projects" style="--i: 4" (click)="scrollToSection('projects')"> Projects </a>
+    </li>
+
+    <li>
+      <a href="#experience" style="--i: 5" (click)="scrollToSection('experience')"> Experience </a>
+    </li>
+
+    <li>
+      <a href="#certificates" style="--i: 6" (click)="scrollToSection('certificates')">
+        Certificates
+      </a>
+    </li>
+
+    <li>
+      <a href="#contact" style="--i: 7" (click)="scrollToSection('contact')"> Contact </a>
+    </li>
   </ul>
 </nav>

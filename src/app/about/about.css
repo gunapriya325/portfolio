@@ -4,7 +4,7 @@
   padding: 110px 8%;
   background: #090a12;
   color: #ffffff;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .about-container {
