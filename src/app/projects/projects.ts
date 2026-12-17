@@ -62,7 +62,7 @@ export class Projects {
         'REST API',
         'Multer',
       ],
-      liveLink: 'https://smart-attendance-management-1-stvv.onrender.com/login',
+      liveLink: 'https://smart-attendance-management-1-stvv.onrender.com/home',
       githubLink: 'https://github.com/gunapriya325/Smart-attendance-management.git',
       theme: 'attendance-theme',
       status: 'In Development',
